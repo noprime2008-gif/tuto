@@ -1,0 +1,22 @@
+{
+  "DT40-PRO-GLORY": {
+    "credits": 500,
+    "created": 1796444545.9259238,
+    "used_by": null
+  },
+  "DT40-WELCOME": {
+    "credits": 50,
+    "created": 1796444545.9259279,
+    "used_by": null
+  },
+  "SIF4T-4A69AD58": {
+    "credits": 4,
+    "created": 1796704345.1312568,
+    "used_by": [
+      "test"
+    ],
+    "used_count": 1,
+    "max_uses": 2,
+    "used_at": 1796704494.4299152
+  }
+}
