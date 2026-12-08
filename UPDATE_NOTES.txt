@@ -1,0 +1,29 @@
+SIF4T DIABLO update
+
+1. Guild privacy and authorization
+- Authenticated users can load only squads owned by their account.
+- New squad files store owner_username.
+- Legacy squad files without an owner are shown only when ownership can be matched unambiguously from the user's launch history.
+- Squad deletion is admin-only.
+- Squad pause/resume/restart is allowed for admins and the squad's owner only.
+- Admin-only endpoints for global account management are protected.
+- Squad detail API checks ownership before returning account details.
+- Dashboard stats, launch progress and history are scoped to the signed-in user.
+
+2. Dashboard UI
+- Removed the large Launch New Guild panel from the home page.
+- Added a centered + button to the bottom navigation.
+- The + button opens a Launch New Guild popup with Guild/Clan ID, Squad Size and Region fields.
+- Added a personalized welcome message and Join Telegram button.
+- My Guilds remains on the home page beneath the welcome section.
+
+3. Coupon multi-account usage
+- Newly generated coupons allow 10 distinct accounts by default.
+- Admin can change Max Accounts Per Code in the Create Coupons section.
+- Each username can redeem a given coupon only once.
+- Existing legacy coupons keep their previous single-use behavior unless max_uses is set.
+
+Validation performed
+- main.py passed Python bytecode compilation.
+- dashboard.html and admin.html inline JavaScript passed Node syntax checking.
+- Full runtime integration was not executed in this environment because the project dependency `pycryptodome` (Crypto module) is not installed here. Install requirements.txt before running the app.

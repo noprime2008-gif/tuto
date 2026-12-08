@@ -1,0 +1,31 @@
+{
+  "teat": {
+    "password": "a14f39bae24e593b6cf4e1e3829d29da6b5cdeb91bb67131e4d9131e1b9e312f",
+    "is_admin": false,
+    "credits": 21,
+    "guilds": [],
+    "created": 1796704291.715462
+  },
+  "admin": {
+    "password": "3216601a03e265f571b21ac334f87b7c1710555d7eef1b361c9fff49b56d6eb8",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796704291.744426
+  },
+  "test": {
+    "password": "532eaabd9574880dbf76b9b8cc00832c20a6ec113d682299550d7a6e0f345e25",
+    "is_admin": false,
+    "credits": 1,
+    "guilds": [
+      {
+        "guild_id": "3105150936",
+        "clan_id": "3105150936",
+        "count": 4,
+        "region": "BD",
+        "at": 1796704563.163795
+      }
+    ],
+    "created": 1796704485.1331174
+  }
+}
